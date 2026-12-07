@@ -1,0 +1,11 @@
+.color1{
+    background-color: grey;
+    position: sticky;
+    top: 10px;
+}
+
+h1{
+  font-family: "Diplomata", serif;
+  font-weight: 400;
+  font-style: normal;
+}

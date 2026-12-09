@@ -14,7 +14,10 @@
 .color4{
     background-color: grey;
 }
-
+img{
+    display: block;
+    max-width: 100%;
+}
 .container{
     height: 150vh;
 }
@@ -27,7 +30,7 @@ main{
 }
 
 #Experience h2{
-    font-size: 2rem;
+    font-size: 4rem;
     color: red;
 }
 
@@ -35,6 +38,23 @@ main{
     text-decoration: none;
 }
 
+
+
+.about_section{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.img, .text{
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+
+}
 section{
     padding: 10px 20px;
     margin: 5px;
@@ -44,6 +64,7 @@ section{
     flex-direction: column;
     justify-content: flex-start;
     align-items: center;
+    font-size: 1.5rem;
     
 }
 nav{

@@ -48,8 +48,25 @@ main{
     align-items: center;
 
 }
-.img, .text{
+.img{
     padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+
+}
+
+.project_section{
+      display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.img2{
+     padding: 12px;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;

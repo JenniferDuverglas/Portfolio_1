@@ -21,6 +21,9 @@ img{
 .container{
     height: 150vh;
 }
+.name1{
+    text-align: center;
+}
 header{
     position: sticky;
     top: 0px;
@@ -38,6 +41,14 @@ main{
 #Experience a{
     text-decoration: none;
 }
+
+.text, .pic{
+    /* flex: 1; */
+    width: 50%;
+    background-color: aqua;
+    padding: 10px;
+}
+
 
 
 

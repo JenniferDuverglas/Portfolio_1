@@ -19,7 +19,7 @@ img{
     max-width: 100%;
 }
 .container{
-    height: 150vh;
+    /* height: 150vh; */
 }
 .name1{
     text-align: center;
@@ -175,7 +175,7 @@ h1{
 }
 
 main{
-    flex:3;
+    /* flex:3; */
 }
 
 /* header{

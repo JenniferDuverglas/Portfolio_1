@@ -32,6 +32,22 @@ main{
     height:100%;
 }
 
+p{
+    line-height: 1.6;
+    font-size: 1.2rem;
+}
+
+h1{
+    font-size: 3.815rem;
+}
+h2{
+    font-size: 3.052rem;
+}
+h3{
+    font-size: 2.441rem;
+}
+
+
 #Experience h2{
     font-size: 4rem;
     color: red;
@@ -45,7 +61,7 @@ main{
 .text, .pic{
     /* flex: 1; */
     width: 50%;
-    background-color: aqua;
+    /* background-color: aqua; */
     padding: 10px;
 }
 

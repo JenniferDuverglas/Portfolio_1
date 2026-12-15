@@ -98,11 +98,21 @@ img{
 
 .project_section{
     display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    /* height: 100%; */
+
+}
+.project_text{
+    display: flex;
     flex-direction: row;
     justify-content: space-around;
     align-items: center;
+    height: 100%;
 
 }
+
 
 .img2{
      padding: 12px;

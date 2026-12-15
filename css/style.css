@@ -19,7 +19,7 @@ img{
     max-width: 100%;
 }
 .container{
-    height: 150vh;
+    /* height: 150vh; */
 }
 .name1{
     text-align: center;
@@ -31,6 +31,22 @@ header{
 main{
     height:100%;
 }
+
+p{
+    line-height: 1.6;
+    font-size: 1.2rem;
+}
+
+h1{
+    font-size: 3.815rem;
+}
+h2{
+    font-size: 3.052rem;
+}
+h3{
+    font-size: 2.441rem;
+}
+
 
 #Experience h2{
     font-size: 4rem;
@@ -82,11 +98,21 @@ img{
 
 .project_section{
     display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    /* height: 100%; */
+
+}
+.project_text{
+    display: flex;
     flex-direction: row;
     justify-content: space-around;
     align-items: center;
+    height: 100%;
 
 }
+
 
 .img2{
      padding: 12px;
@@ -149,7 +175,7 @@ h1{
 }
 
 main{
-    flex:3;
+    /* flex:3; */
 }
 
 /* header{

@@ -26,9 +26,7 @@ header{
     position: sticky;
     top: 0px;
 }
-main{
-    height:100%;
-}
+
 
 p{
     line-height: 1.6;
@@ -48,7 +46,7 @@ h3{
 
 #Experience h2{
     font-size: 4rem;
-    color: red;
+    color: black;
     
 }
 
@@ -184,14 +182,5 @@ img{
 
 .img2{
     max-width: 100%;
-}
-.about_section{
-
-
-
-}
-
-.projects{
-
 }
 

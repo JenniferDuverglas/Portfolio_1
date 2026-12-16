@@ -27,20 +27,28 @@ header{
     top: 0px;
 }
 
-
+img{
+    max-width: 100%;
+}
 p{
     line-height: 1.6;
     font-size: 1.2rem;
 }
 
 h1{
-    font-size: 3.815rem;
+font-size: 2.027rem;
+font-size: clamp(2.027rem, -0.7235858585858588rem + 7.2383838383838395vw, 5.61rem);
 }
+
 h2{
-    font-size: 3.052rem;
+    font-size: 1.802rem;
+font-size: clamp(1.802rem, -0.045797979797979504rem + 4.862626262626262vw, 4.209rem);
+
 }
 h3{
-    font-size: 2.441rem;
+font-size: 1.602rem;
+font-size: clamp(1.602rem, 0.4082626262626263rem + 3.1414141414141414vw, 3.157rem);
+
 }
 
 
@@ -52,6 +60,7 @@ h3{
 
 #Experience a{
     text-decoration: none;
+    
 }
 img{
     max-width: 100%;;
@@ -115,7 +124,7 @@ img{
     flex-direction: column;
     justify-content: flex-start;
     align-items: center;
-    width: 50%;
+    /* width: 50%; */
 
 }
 section{
@@ -159,6 +168,7 @@ h1{
   font-family: "Diplomata", serif;
   font-weight: 400;
   font-style: normal;
+  
 }
 .center{
     flex:1;
@@ -169,18 +179,24 @@ h1{
     
 }
 
-img{
+/* img{
     max-width: 100%;
     height: auto;
     margin:auto
-}
-.pic{
+} */
+/* .pic{
     max-width: 100%;
     height: auto;
     margin:auto
-}
+} */
 
-.img2{
+/* .img2{
     max-width: 100%;
+} */
+
+@media(max-width: 50rem) {
+    .about_section{
+        flex-direction: column;
+    }
 }
 

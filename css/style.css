@@ -18,8 +18,8 @@ img{
     max-width: 380px;      /* prevents photos from getting huge on big monitors */
     height: auto;
     border-radius: 28px;   /* scales more evenly than 80px */
-    border: 2px dotted blue;
-    box-shadow: 0px 8px 10px 0px rgba(8, 36, 199, 0.66);
+    border: 3px dotted white;
+    box-shadow: 0px 20px 10px 0px black;
 }
 body{
     background-image: url(../images/blue.jpg);
@@ -32,6 +32,8 @@ body{
 header{
     position: sticky;
     top: 0px;
+    /* height: 300px; */
+    padding: 20px;
 }
 
 
@@ -144,20 +146,28 @@ section{
     
 }
 nav{
-    background-color: rgb(88, 85, 85);
+    background-color: black;
     padding: 10px;
     display: flex;
     flex-direction: row;
     justify-content: space-around;
     align-items: center;
+    height: 100px;
+    border-radius: 5px;;
+    
 
-    flex:0.5;
+    /* flex:0.5; */
     
     /* display: flex;
     flex-direction: column;
     justify-content: space-around;
     align-items: center; */
    
+}
+
+nav a {
+    font-size: 1.0rem;
+font-size: clamp(1.0rem, 0.9648989898989898rem + 0.2686868686868687vw, 1.3rem);
 }
 
 
@@ -230,7 +240,7 @@ h1{
     max-width: 100%;
 } */
 a:link, a:visited {
-     color: blue;
+     color: white;
 } 
 
 a:hover, a:focus, a:active {

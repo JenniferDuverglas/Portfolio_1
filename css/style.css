@@ -1,54 +1,37 @@
-.color1{
-    background-color: grey;
+/* .color1{
+    background-color: black;
     position: sticky;
     top: 10px;
-}
-.color2{
-    background-color: grey;
+} */
+
+
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
 }
 
-.color3{
-    background-color: beige;
-}
-
-.color4{
-    background-color: grey;
-}
 img{
     display: block;
-    max-width: 100%;
+    width: 100%;
+    max-width: 380px;      /* prevents photos from getting huge on big monitors */
+    height: auto;
+    border-radius: 28px;   /* scales more evenly than 80px */
+    border: 2px dotted blue;
+    box-shadow: 0px 8px 10px 0px rgba(8, 36, 199, 0.66);
 }
-
+body{
+    background-image: url(../images/blue.jpg);
+    background-repeat: no-repeat;
+     background-size: cover;
+}
 .name1{
     text-align: center;
 }
 header{
     position: sticky;
     top: 0px;
-}
-
-img{
-    max-width: 100%;
-}
-p{
-    line-height: 1.6;
-    font-size: 1.2rem;
-}
-
-h1{
-font-size: 2.027rem;
-font-size: clamp(2.027rem, -0.7235858585858588rem + 7.2383838383838395vw, 5.61rem);
-}
-
-h2{
-    font-size: 1.802rem;
-font-size: clamp(1.802rem, -0.045797979797979504rem + 4.862626262626262vw, 4.209rem);
-
-}
-h3{
-font-size: 1.602rem;
-font-size: clamp(1.602rem, 0.4082626262626263rem + 3.1414141414141414vw, 3.157rem);
-
 }
 
 
@@ -62,12 +45,6 @@ font-size: clamp(1.602rem, 0.4082626262626263rem + 3.1414141414141414vw, 3.157re
 #Experience a{
     text-decoration: none;
     
-}
-img{
-    max-width: 100%;
-    border-radius: 80px;
-     border: 2px dotted blue;
-    box-shadow: 0px 8px 10px 0px rgba(8, 36, 199, 0.66);
 }
 
 .text, .pic{
@@ -85,23 +62,47 @@ img{
 } */
 
 
-.about_section{
+.about_section, .proje{
     display: flex;
     flex-direction: row;
     justify-content: space-around;
     align-items: center;
 
 }
-.img{
-    padding: 12px;
+.project_section{
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
+    justify-content: space-around;
     align-items: center;
     
 
 }
-.pictures{
+/* additions from Gemini to center text at larger screen widths */
+/* .about_section,
+.project_section {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.pic,
+.text,
+.img2,
+.project_text p {
+    flex: 1;
+    min-width: 0;
+    width: auto;
+    padding: 10px;
+} */
+
+/* Center images inside their half so there's no awkward gap */
+.pic,
+.img2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* .pictures{
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
@@ -109,40 +110,27 @@ img{
 }
 .pictures img{
     width: 25%;
-}
+} */
 
-.project_section{
-    display: flex;
-    flex-direction: column;
-    justify-content: space-around;
-    align-items: center;
-    /* height: 100%; */
 
-}
-.project_text{
+/* .project_text{
     display: flex;
     flex-direction: row;
     justify-content: space-around;
     align-items: center;
     height: 100%;
 
-}
+} */
 
 
-.img2{
+/* .img2{
      padding: 12px;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
     align-items: center;
-    /* width: 50%; */
-    /* border-radius: 80px;
-     border: 2px dotted blue;
-    box-shadow: 0px 8px 10px 0px rgba(8, 36, 199, 0.66); */
 
-
-
-}
+} */
 section{
     padding: 10px 20px;
     margin: 5px;
@@ -178,12 +166,44 @@ nav{
      transform: scale(1.5);
      transition: 2s;
 } */
-
+p{
+    line-height: 1.6;
+    font-size: 1.2rem;
+}
 
 h1{
-  font-family: "Diplomata", serif;
-  font-weight: 400;
-  font-style: normal;
+    font-family: "Diplomata", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2.027rem;
+    font-size: clamp(2.027rem, -0.7235858585858588rem + 7.2383838383838395vw, 5.61rem);
+}
+
+/* different clamp functions from gemini based on viewport width */
+/* Keep text proportional and easy to read on wide screens */
+p {
+    line-height: 1.6;
+    font-size: clamp(1rem, 1.15vw, 1.25rem);
+    max-width: 55ch;
+}
+
+h2 {
+    font-size: clamp(1.8rem, 3.5vw, 3rem);
+}
+
+/* h2{
+    font-size: 1.802rem;
+    font-size: clamp(1.802rem, -0.045797979797979504rem + 4.862626262626262vw, 4.209rem);
+
+} */
+h3{
+font-size: 1.602rem;
+font-size: clamp(1.602rem, 0.4082626262626263rem + 3.1414141414141414vw, 3.157rem);
+
+}
+
+h1{
+  
   
 }
 .center{
@@ -209,22 +229,34 @@ h1{
 /* .img2{
     max-width: 100%;
 } */
+a:link, a:visited {
+     color: blue;
+} 
 
-@media(max-width: 50rem) {
-    .about_section{
-        flex-direction: column;
-    }
+a:hover, a:focus, a:active {
+     color: purple;
+     text-decoration: underline;
 }
 
 a {
      text-decoration: none;
 }
 
-a:link, a:visited {
-     color: blue;
-}
-a:hover, a:focus, a:active {
-     color: purple;
-     text-decoration: underline;
-}
+@media(max-width: 50rem) {
+    .about_section, .project_section{
+        flex-direction: column;
+    }
 
+    /* .pic,
+    .text,
+    .img2,
+    .project_text p {
+        width: 100%;
+    } */
+
+    .pic{
+        flex-direction: column;
+    }
+
+
+}
